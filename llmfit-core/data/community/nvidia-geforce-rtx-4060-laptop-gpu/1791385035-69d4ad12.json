@@ -1,0 +1,33 @@
+{
+  "hardware": {
+    "cpu": "AMD Ryzen 7 7735HS with Radeon Graphics",
+    "cpuCores": 16,
+    "gpuCount": 2,
+    "hardwareName": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "hwClass": "DISCRETE_GPU",
+    "memTierGb": 9,
+    "os": "windows",
+    "ramGb": 31.25,
+    "unifiedMemory": false,
+    "vramGb": 8.0
+  },
+  "results": [
+    {
+      "avgOutputTokens": 150.0,
+      "avgTotalMs": 3669.91,
+      "avgTps": 43.24,
+      "avgTtftMs": null,
+      "maxTps": 43.93,
+      "minTps": 42.23,
+      "model": "Qwen2.5-7B-1M",
+      "numRuns": 4,
+      "provider": "llamacpp"
+    }
+  ],
+  "schemaVersion": 1,
+  "submittedAtUnix": 1791385035,
+  "tool": {
+    "name": "llmfit",
+    "version": "1.1.16"
+  }
+}

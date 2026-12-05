@@ -1,0 +1,29 @@
+{
+  "productName": "llmfit",
+  "version": "0.4.8",
+  "identifier": "com.llmfit.desktop",
+  "build": {
+    "frontendDist": "./ui"
+  },
+  "bundle": {
+    "windows": {
+      "webviewInstallMode": {
+        "type": "downloadBootstrapper"
+      }
+    }
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "title": "llmfit — LLM Hardware Fitting",
+        "width": 1100,
+        "height": 800,
+        "resizable": false
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; style-src 'self'; script-src 'self'"
+    }
+  }
+}
