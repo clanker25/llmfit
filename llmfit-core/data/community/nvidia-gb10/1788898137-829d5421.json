@@ -1,0 +1,33 @@
+{
+  "hardware": {
+    "cpu": "Cortex-A725",
+    "cpuCores": 10,
+    "gpuCount": 1,
+    "hardwareName": "NVIDIA GB10",
+    "hwClass": "UNIFIED",
+    "memTierGb": 128,
+    "os": "linux",
+    "ramGb": 120.63,
+    "unifiedMemory": true,
+    "vramGb": 121.63
+  },
+  "results": [
+    {
+      "avgOutputTokens": 243.0,
+      "avgTotalMs": 3168.71,
+      "avgTps": 79.87,
+      "avgTtftMs": 93.01,
+      "maxTps": 70.28,
+      "minTps": 79.36,
+      "model": "ornith-1.5:35b",
+      "numRuns": 4,
+      "provider": "ollama"
+    }
+  ],
+  "schemaVersion": 0,
+  "submittedAtUnix": 1788898299,
+  "tool": {
+    "name": "llmfit",
+    "version": "1.1.14"
+  }
+}
