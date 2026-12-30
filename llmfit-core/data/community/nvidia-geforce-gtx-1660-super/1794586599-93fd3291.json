@@ -1,0 +1,42 @@
+{
+  "hardware": {
+    "cpu": "AMD Ryzen 5 3600 6-Core Processor",
+    "cpuCores": 12,
+    "gpuCount": 0,
+    "hardwareName": "NVIDIA GeForce GTX 1660 SUPER",
+    "hwClass": "DISCRETE_GPU",
+    "memTierGb": 6,
+    "os": "windows",
+    "pcieLinks": [
+      {
+        "generation": 3,
+        "index": 0,
+        "max_generation": 2,
+        "max_width": 32,
+        "width": 16
+      }
+    ],
+    "ramGb": 15.93,
+    "unifiedMemory": false,
+    "vramGb": 5.0
+  },
+  "results": [
+    {
+      "avgOutputTokens": 201.0,
+      "avgTotalMs": 6713.9,
+      "avgTps": 31.86,
+      "avgTtftMs": 372.47,
+      "maxTps": 32.24,
+      "minTps": 30.65,
+      "model": "qwen2.5:7b-instruct-q4_K_M",
+      "numRuns": 3,
+      "provider": "ollama"
+    }
+  ],
+  "schemaVersion": 1,
+  "submittedAtUnix": 1794682500,
+  "tool": {
+    "name": "llmfit",
+    "version": "1.1.20"
+  }
+}

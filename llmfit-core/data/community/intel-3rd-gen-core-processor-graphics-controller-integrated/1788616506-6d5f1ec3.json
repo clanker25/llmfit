@@ -1,0 +1,33 @@
+{
+  "hardware": {
+    "cpu": "Intel(R) Core(TM) i5-3230M CPU @ 2.60GHz",
+    "cpuCores": 4,
+    "gpuCount": 2,
+    "hardwareName": "Intel 3rd Gen Core processor Graphics Controller (integrated)",
+    "hwClass": "UNIFIED",
+    "memTierGb": 16,
+    "os": "linux",
+    "ramGb": 16.52,
+    "unifiedMemory": false,
+    "vramGb": 15.52
+  },
+  "results": [
+    {
+      "avgOutputTokens": 166.0,
+      "avgTotalMs": 28434.46,
+      "avgTps": 6.4,
+      "avgTtftMs": 1756.94,
+      "maxTps": 6.4,
+      "minTps": 6.4,
+      "model": "qwen3-vl:2b",
+      "numRuns": 1,
+      "provider": "ollama"
+    }
+  ],
+  "schemaVersion": 2,
+  "submittedAtUnix": 1788625494,
+  "tool": {
+    "name": "llmfit",
+    "version": "1.1.12"
+  }
+}
